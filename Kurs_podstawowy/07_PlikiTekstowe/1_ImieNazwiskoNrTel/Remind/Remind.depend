@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1740850469 source:c:\users\admin\desktop\c++ files\07_plikitekstowe\1_imienazwiskonrtel\remind\main.cpp
+	<iostream>
+	<fstream>
+

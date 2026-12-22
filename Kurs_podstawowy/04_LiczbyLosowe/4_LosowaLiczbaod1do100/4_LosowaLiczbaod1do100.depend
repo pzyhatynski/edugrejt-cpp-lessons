@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1740255085 source:c:\users\admin\desktop\c++ files\04_liczbylosowe\4_losowaliczbaod1do100\main.cpp
+	<iostream>
+	<cstdlib>
+	<time.h>
+

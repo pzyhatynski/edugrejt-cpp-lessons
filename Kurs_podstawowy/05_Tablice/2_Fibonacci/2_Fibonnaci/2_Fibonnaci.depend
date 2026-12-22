@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1740410804 source:c:\users\admin\desktop\c++ files\05_tablice\2_fibonacci\2_fibonnaci\main.cpp
+	<iostream>
+	<iomanip>
+

@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1740687319 source:c:\users\admin\desktop\c++ files\07_plikitekstowe\1_imienazwiskonrtel\pliktekstowyzapisimienazwiskonrtel\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+
+1740687550 source:c:\users\admin\desktop\c++ files\07_plikitekstowe\1_imienazwiskonrtel\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+

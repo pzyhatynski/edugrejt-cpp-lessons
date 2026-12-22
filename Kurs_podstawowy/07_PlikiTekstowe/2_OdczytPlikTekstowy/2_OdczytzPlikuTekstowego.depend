@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1740688173 source:c:\users\admin\desktop\c++ files\07_plikitekstowe\1_imienazwiskonrtel\2_odczytzplikutekstowego\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+
+1740688906 source:c:\users\admin\desktop\c++ files\07_plikitekstowe\2_odczytpliktekstowy\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	<stdio.h>
+

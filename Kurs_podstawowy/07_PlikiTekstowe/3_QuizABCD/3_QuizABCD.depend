@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1740693619 source:c:\users\admin\desktop\c++ files\07_plikitekstowe\3_quizabcd\main.cpp
+	<iostream>
+	<fstream>
+

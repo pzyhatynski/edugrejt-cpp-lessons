@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1740492552 source:c:\users\admin\desktop\c++ files\06_switchcase menuglowne\6_switchdodajacresponsywnosc_char\6_char\main.cpp
+	<iostream>
+	<conio.h>
+

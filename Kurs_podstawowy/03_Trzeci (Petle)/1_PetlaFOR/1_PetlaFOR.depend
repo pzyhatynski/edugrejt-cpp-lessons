@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1740304374 source:c:\users\admin\desktop\c++ files\03_trzeci (petle)\1_petlafor\main.cpp
+	<iostream>
+	<windows.h>
+
